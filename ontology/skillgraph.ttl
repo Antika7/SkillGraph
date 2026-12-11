@@ -1,0 +1,249 @@
+@prefix : <urn:webprotege:ontology:2eeddec1-b2d4-4514-800a-d834b0c77b98#> .
+@prefix sg: <http://example.org/skillgraph#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <urn:webprotege:ontology:2eeddec1-b2d4-4514-800a-d834b0c77b98> .
+
+<urn:webprotege:ontology:2eeddec1-b2d4-4514-800a-d834b0c77b98> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://webprotege.stanford.edu/R7LyjAE2TvTqWHAy7SzrB7S
+<http://webprotege.stanford.edu/R7LyjAE2TvTqWHAy7SzrB7S> rdf:type owl:ObjectProperty ;
+                                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/R7dx4wW6k4bVNkiFx4bNDBp> ;
+                                                         rdfs:range <http://webprotege.stanford.edu/RDypR0oXIRMztqgVRB70kK2> ;
+                                                         rdfs:label "assessedSkill"@en .
+
+
+###  http://webprotege.stanford.edu/R7oVpx9Xuk6tENsOW2rDbfU
+<http://webprotege.stanford.edu/R7oVpx9Xuk6tENsOW2rDbfU> rdf:type owl:ObjectProperty ;
+                                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/R7gOaNLr1oaCPKINYsyjUE3> ;
+                                                         rdfs:range <http://webprotege.stanford.edu/R850RLTkb480mMf4hrIAXaM> ;
+                                                         rdfs:label "locatedIn"@en .
+
+
+###  http://webprotege.stanford.edu/R8iGC4wfQqZsUx25RbbBSzB
+<http://webprotege.stanford.edu/R8iGC4wfQqZsUx25RbbBSzB> rdf:type owl:ObjectProperty ;
+                                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/Rd5h1EkNoapF4HDJVAkK5T> ;
+                                                         rdfs:range <http://webprotege.stanford.edu/RDypR0oXIRMztqgVRB70kK2> ;
+                                                         rdfs:label "forSkill"@en .
+
+
+###  http://webprotege.stanford.edu/R8tBlXHeZ63drWVeAiOEqsO
+<http://webprotege.stanford.edu/R8tBlXHeZ63drWVeAiOEqsO> rdf:type owl:ObjectProperty ;
+                                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/R7gOaNLr1oaCPKINYsyjUE3> ;
+                                                         rdfs:range <http://webprotege.stanford.edu/RaaMBrYu1F8fLIHz51WEgK> ;
+                                                         rdfs:label "hasRole"@en .
+
+
+###  http://webprotege.stanford.edu/R98j8kQcrxi6ZB2A2Lf2Zqz
+<http://webprotege.stanford.edu/R98j8kQcrxi6ZB2A2Lf2Zqz> rdf:type owl:ObjectProperty ;
+                                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/R7dx4wW6k4bVNkiFx4bNDBp> ;
+                                                         rdfs:range <http://webprotege.stanford.edu/RBtxYP3KwEAeEWhxucormSQ> ;
+                                                         rdfs:label "demonstratedBy"@en .
+
+
+###  http://webprotege.stanford.edu/RDQ8xIbuomujIP8J1sjRJEf
+<http://webprotege.stanford.edu/RDQ8xIbuomujIP8J1sjRJEf> rdf:type owl:ObjectProperty ;
+                                                         rdfs:subPropertyOf owl:topObjectProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/R7gOaNLr1oaCPKINYsyjUE3> ;
+                                                         rdfs:range <http://webprotege.stanford.edu/R8mW0sX9xxz2mRLUdaYzkSU> ;
+                                                         rdfs:label "postedBy"@en .
+
+
+###  http://webprotege.stanford.edu/ReG3hMOPxxWJI999V4chCt
+<http://webprotege.stanford.edu/ReG3hMOPxxWJI999V4chCt> rdf:type owl:ObjectProperty ;
+                                                        rdfs:subPropertyOf owl:topObjectProperty ;
+                                                        rdfs:domain <http://webprotege.stanford.edu/R7gOaNLr1oaCPKINYsyjUE3> ;
+                                                        rdfs:range <http://webprotege.stanford.edu/Rd5h1EkNoapF4HDJVAkK5T> ;
+                                                        rdfs:label "hasRequirement"@en .
+
+
+###  http://webprotege.stanford.edu/RxJifLnOHA3mZWR4RgHIAy
+<http://webprotege.stanford.edu/RxJifLnOHA3mZWR4RgHIAy> rdf:type owl:ObjectProperty ;
+                                                        rdfs:subPropertyOf owl:topObjectProperty ;
+                                                        rdfs:domain <http://webprotege.stanford.edu/RCaKPTTdWfAs0viHtvTNNOD> ;
+                                                        rdfs:range <http://webprotege.stanford.edu/R7dx4wW6k4bVNkiFx4bNDBp> ;
+                                                        rdfs:label "hasSkillAssessment"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://webprotege.stanford.edu/RBZxXnLZAJDaD2Dw6UGwtxA
+<http://webprotege.stanford.edu/RBZxXnLZAJDaD2Dw6UGwtxA> rdf:type owl:DatatypeProperty ;
+                                                         rdfs:subPropertyOf owl:topDataProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/RB8o7fo5MKbQGKuGC1s607N> ;
+                                                         rdfs:range xsd:string ;
+                                                         rdfs:label "issuingOrganization"@en .
+
+
+###  http://webprotege.stanford.edu/RCno7C0yTETeKiqQJd1HJ4A
+<http://webprotege.stanford.edu/RCno7C0yTETeKiqQJd1HJ4A> rdf:type owl:DatatypeProperty ;
+                                                         rdfs:subPropertyOf owl:topDataProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/RBtxYP3KwEAeEWhxucormSQ> ;
+                                                         rdfs:range xsd:dateTime ;
+                                                         rdfs:label "completionDate"@en .
+
+
+###  http://webprotege.stanford.edu/RD120B3fNevHZJxXaCySJP4
+<http://webprotege.stanford.edu/RD120B3fNevHZJxXaCySJP4> rdf:type owl:DatatypeProperty ;
+                                                         rdfs:subPropertyOf owl:topDataProperty ;
+                                                         rdfs:domain <http://webprotege.stanford.edu/R7gOaNLr1oaCPKINYsyjUE3> ;
+                                                         rdfs:range xsd:integer ;
+                                                         rdfs:label "postingId"@en .
+
+
+###  http://webprotege.stanford.edu/RXBI2l17EuUtdz5SICjlzG
+<http://webprotege.stanford.edu/RXBI2l17EuUtdz5SICjlzG> rdf:type owl:DatatypeProperty ;
+                                                        rdfs:subPropertyOf owl:topDataProperty ;
+                                                        rdfs:domain <http://webprotege.stanford.edu/RBtxYP3KwEAeEWhxucormSQ> ;
+                                                        rdfs:range xsd:anyURI ;
+                                                        rdfs:label "credentialURL"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://webprotege.stanford.edu/R7dx4wW6k4bVNkiFx4bNDBp
+<http://webprotege.stanford.edu/R7dx4wW6k4bVNkiFx4bNDBp> rdf:type owl:Class ;
+                                                         rdfs:label "SkillAssessment"@en .
+
+
+###  http://webprotege.stanford.edu/R7gOaNLr1oaCPKINYsyjUE3
+<http://webprotege.stanford.edu/R7gOaNLr1oaCPKINYsyjUE3> rdf:type owl:Class ;
+                                                         rdfs:label "Job"@en .
+
+
+###  http://webprotege.stanford.edu/R850RLTkb480mMf4hrIAXaM
+<http://webprotege.stanford.edu/R850RLTkb480mMf4hrIAXaM> rdf:type owl:Class ;
+                                                         rdfs:label "PostingLocation"@en .
+
+
+###  http://webprotege.stanford.edu/R8mW0sX9xxz2mRLUdaYzkSU
+<http://webprotege.stanford.edu/R8mW0sX9xxz2mRLUdaYzkSU> rdf:type owl:Class ;
+                                                         rdfs:label "Company"@en .
+
+
+###  http://webprotege.stanford.edu/RB8o7fo5MKbQGKuGC1s607N
+<http://webprotege.stanford.edu/RB8o7fo5MKbQGKuGC1s607N> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <http://webprotege.stanford.edu/RBtxYP3KwEAeEWhxucormSQ> ;
+                                                         rdfs:label "Certification"@en .
+
+
+###  http://webprotege.stanford.edu/RBtxYP3KwEAeEWhxucormSQ
+<http://webprotege.stanford.edu/RBtxYP3KwEAeEWhxucormSQ> rdf:type owl:Class ;
+                                                         rdfs:label "Evidence"@en .
+
+
+###  http://webprotege.stanford.edu/RCaKPTTdWfAs0viHtvTNNOD
+<http://webprotege.stanford.edu/RCaKPTTdWfAs0viHtvTNNOD> rdf:type owl:Class ;
+                                                         rdfs:label "Person"@en .
+
+
+###  http://webprotege.stanford.edu/RDypR0oXIRMztqgVRB70kK2
+<http://webprotege.stanford.edu/RDypR0oXIRMztqgVRB70kK2> rdf:type owl:Class ;
+                                                         rdfs:label "Skill"@en .
+
+
+###  http://webprotege.stanford.edu/RaaMBrYu1F8fLIHz51WEgK
+<http://webprotege.stanford.edu/RaaMBrYu1F8fLIHz51WEgK> rdf:type owl:Class ;
+                                                        rdfs:label "Role"@en .
+
+
+###  http://webprotege.stanford.edu/Rd5h1EkNoapF4HDJVAkK5T
+<http://webprotege.stanford.edu/Rd5h1EkNoapF4HDJVAkK5T> rdf:type owl:Class ;
+                                                        rdfs:subClassOf owl:Thing ;
+                                                        rdfs:label "SkillRequirement"@en .
+
+
+###  http://webprotege.stanford.edu/RnFq7mEnZFfcjSxmVDYcr0
+<http://webprotege.stanford.edu/RnFq7mEnZFfcjSxmVDYcr0> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <http://webprotege.stanford.edu/RBtxYP3KwEAeEWhxucormSQ> ;
+                                                        rdfs:label "Project"@en .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://webprotege.stanford.edu/R7u0lPnyWHCUvTvjINQUCfi
+<http://webprotege.stanford.edu/R7u0lPnyWHCUvTvjINQUCfi> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/Rd5h1EkNoapF4HDJVAkK5T> ;
+                                                         <http://webprotege.stanford.edu/R8iGC4wfQqZsUx25RbbBSzB> <http://webprotege.stanford.edu/RCus4IjK5EyMNdIgZx0cysr> ;
+                                                         rdfs:label "SAP_DS_RAG_Requirement"@en .
+
+
+###  http://webprotege.stanford.edu/R8LJ3GAcGcodqxKQIxFvznA
+<http://webprotege.stanford.edu/R8LJ3GAcGcodqxKQIxFvznA> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RaaMBrYu1F8fLIHz51WEgK> ;
+                                                         rdfs:label "Data Scientist"@en .
+
+
+###  http://webprotege.stanford.edu/R8O5xtfqRdJdcLrdplJCXil
+<http://webprotege.stanford.edu/R8O5xtfqRdJdcLrdplJCXil> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/R7dx4wW6k4bVNkiFx4bNDBp> ;
+                                                         <http://webprotege.stanford.edu/R7LyjAE2TvTqWHAy7SzrB7S> <http://webprotege.stanford.edu/RCus4IjK5EyMNdIgZx0cysr> ;
+                                                         <http://webprotege.stanford.edu/R98j8kQcrxi6ZB2A2Lf2Zqz> <http://webprotege.stanford.edu/RC2NMj85QI1HAPrS4Ou81es> ;
+                                                         rdfs:label "AntikaRAG"@en .
+
+
+###  http://webprotege.stanford.edu/R9uXPg9wpsapRcGbokUFxT
+<http://webprotege.stanford.edu/R9uXPg9wpsapRcGbokUFxT> rdf:type owl:NamedIndividual ,
+                                                                 <http://webprotege.stanford.edu/R8mW0sX9xxz2mRLUdaYzkSU> ;
+                                                        rdfs:label "SAP"@en .
+
+
+###  http://webprotege.stanford.edu/R9veKVdrFvOShM6HXdnN33I
+<http://webprotege.stanford.edu/R9veKVdrFvOShM6HXdnN33I> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RCaKPTTdWfAs0viHtvTNNOD> ;
+                                                         <http://webprotege.stanford.edu/RxJifLnOHA3mZWR4RgHIAy> <http://webprotege.stanford.edu/R8O5xtfqRdJdcLrdplJCXil> ;
+                                                         rdfs:label "Antika"@en .
+
+
+###  http://webprotege.stanford.edu/RC2NMj85QI1HAPrS4Ou81es
+<http://webprotege.stanford.edu/RC2NMj85QI1HAPrS4Ou81es> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RB8o7fo5MKbQGKuGC1s607N> ;
+                                                         <http://webprotege.stanford.edu/RBZxXnLZAJDaD2Dw6UGwtxA> "Deep Learning AI"^^xsd:string ;
+                                                         <http://webprotege.stanford.edu/RCno7C0yTETeKiqQJd1HJ4A> "2026-10-22T00:00:00"^^xsd:dateTime ;
+                                                         <http://webprotege.stanford.edu/RXBI2l17EuUtdz5SICjlzG> "\"https://learn.deeplearning.ai/\"^^xsd:anyURI"^^xsd:string ;
+                                                         rdfs:label "RAG_Certification"@en .
+
+
+###  http://webprotege.stanford.edu/RCus4IjK5EyMNdIgZx0cysr
+<http://webprotege.stanford.edu/RCus4IjK5EyMNdIgZx0cysr> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/RDypR0oXIRMztqgVRB70kK2> ;
+                                                         rdfs:comment "Retrieval Augmented Generation"^^xsd:string ;
+                                                         rdfs:label "RAG"@en .
+
+
+###  http://webprotege.stanford.edu/RDBrZC4yv0naEhxKcFxfLHS
+<http://webprotege.stanford.edu/RDBrZC4yv0naEhxKcFxfLHS> rdf:type owl:NamedIndividual ,
+                                                                  <http://webprotege.stanford.edu/R850RLTkb480mMf4hrIAXaM> ;
+                                                         rdfs:label "India"@en .
+
+
+###  http://webprotege.stanford.edu/RyehnBusP43MFjjK2IfDWK
+<http://webprotege.stanford.edu/RyehnBusP43MFjjK2IfDWK> rdf:type owl:NamedIndividual ,
+                                                                 <http://webprotege.stanford.edu/R7gOaNLr1oaCPKINYsyjUE3> ;
+                                                        <http://webprotege.stanford.edu/R7oVpx9Xuk6tENsOW2rDbfU> <http://webprotege.stanford.edu/RDBrZC4yv0naEhxKcFxfLHS> ;
+                                                        <http://webprotege.stanford.edu/R8tBlXHeZ63drWVeAiOEqsO> <http://webprotege.stanford.edu/R8LJ3GAcGcodqxKQIxFvznA> ;
+                                                        <http://webprotege.stanford.edu/RDQ8xIbuomujIP8J1sjRJEf> <http://webprotege.stanford.edu/R9uXPg9wpsapRcGbokUFxT> ;
+                                                        <http://webprotege.stanford.edu/ReG3hMOPxxWJI999V4chCt> <http://webprotege.stanford.edu/R7u0lPnyWHCUvTvjINQUCfi> ;
+                                                        <http://webprotege.stanford.edu/RD120B3fNevHZJxXaCySJP4> 1 ;
+                                                        rdfs:label "SAP_DataScientist"@en .
+
+
+###  Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi

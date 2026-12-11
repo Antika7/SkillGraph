@@ -1,5 +1,4 @@
 PLAN.md
 src/__pycache__/
-ontology/skillgraph.ttl
 __pycache__/
 data/skillgraph_built.ttl
