@@ -1,0 +1,27 @@
+# Returns all skills required by a specific job posting.
+#
+# Bind before executing:
+#   ?postingId  xsd:integer   e.g. Literal(2, datatype=XSD.integer)
+#
+# Columns returned:
+#   ?jobLabel   – human-readable job label (company – role (location))
+#   ?skillLabel – label of each required skill
+
+PREFIX wp:   <http://webprotege.stanford.edu/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?jobLabel ?skillLabel
+WHERE {
+  ?job  a                             wp:R7gOaNLr1oaCPKINYsyjUE3 ;
+        rdfs:label                    ?jobLabel ;
+        wp:RD120B3fNevHZJxXaCySJP4   ?postingId ;
+        wp:ReG3hMOPxxWJI999V4chCt    ?req .
+
+  ?req  wp:R8iGC4wfQqZsUx25RbbBSzB   ?skill .
+  ?skill rdfs:label                   ?skillLabel .
+
+  # Restrict to sg: instances so ontology sample individuals are not matched.
+  FILTER(STRSTARTS(STR(?job), "http://example.org/skillgraph#"))
+}
+ORDER BY ?skillLabel

@@ -1,0 +1,15 @@
+# All people in the graph (sg: instances only).
+# Columns: ?person ?label
+
+PREFIX wp:   <http://webprotege.stanford.edu/>
+PREFIX sg:   <http://example.org/skillgraph#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+SELECT ?person ?label
+WHERE {
+  ?person a wp:RCaKPTTdWfAs0viHtvTNNOD ;
+          rdfs:label ?label .
+  FILTER(STRSTARTS(STR(?person), "http://example.org/skillgraph#"))
+}
+ORDER BY ?label

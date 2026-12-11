@@ -1,0 +1,22 @@
+# All job postings with company / role / location.
+# Columns: ?job ?postingId ?label ?company ?role ?location
+
+PREFIX wp:   <http://webprotege.stanford.edu/>
+PREFIX sg:   <http://example.org/skillgraph#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+SELECT ?job ?postingId ?label ?company ?role ?location
+WHERE {
+  ?job a wp:R7gOaNLr1oaCPKINYsyjUE3 ;
+       rdfs:label                 ?label ;
+       wp:RD120B3fNevHZJxXaCySJP4 ?postingId ;
+       wp:RDQ8xIbuomujIP8J1sjRJEf ?c ;
+       wp:R8tBlXHeZ63drWVeAiOEqsO ?r ;
+       wp:R7oVpx9Xuk6tENsOW2rDbfU ?l .
+  ?c rdfs:label ?company .
+  ?r rdfs:label ?role .
+  ?l rdfs:label ?location .
+  FILTER(STRSTARTS(STR(?job), "http://example.org/skillgraph#"))
+}
+ORDER BY ?postingId

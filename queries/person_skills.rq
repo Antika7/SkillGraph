@@ -1,0 +1,27 @@
+# Skills a person has, with supporting evidence.
+# Bind: ?person (URIRef).  One row per (skill, evidence) pair.
+# Columns: ?person ?skill ?skillLabel ?evidence ?evidenceLabel ?evidenceType
+#          ?issuingOrganization ?completionDate ?credentialURL  (each optional)
+
+PREFIX wp:   <http://webprotege.stanford.edu/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?person ?skill ?skillLabel ?evidence ?evidenceLabel ?evidenceType
+       ?issuingOrganization ?completionDate ?credentialURL
+WHERE {
+  ?person wp:RxJifLnOHA3mZWR4RgHIAy ?assessment .
+  ?assessment wp:R7LyjAE2TvTqWHAy7SzrB7S ?skill .
+  ?skill rdfs:label ?skillLabel .
+  OPTIONAL {
+    ?assessment wp:R98j8kQcrxi6ZB2A2Lf2Zqz ?evidence .
+    ?evidence rdfs:label ?evidenceLabel .
+    OPTIONAL { ?evidence wp:RBZxXnLZAJDaD2Dw6UGwtxA ?issuingOrganization }
+    OPTIONAL { ?evidence wp:RCno7C0yTETeKiqQJd1HJ4A ?completionDate }
+    OPTIONAL { ?evidence wp:RXBI2l17EuUtdz5SICjlzG  ?credentialURL }
+    OPTIONAL {
+      ?evidence a ?evidenceType .
+      FILTER(?evidenceType IN (wp:RB8o7fo5MKbQGKuGC1s607N, wp:RnFq7mEnZFfcjSxmVDYcr0))
+    }
+  }
+}
+ORDER BY ?skillLabel

@@ -1,0 +1,14 @@
+# Every skill in the graph.  Columns: ?skill ?label
+
+PREFIX wp:   <http://webprotege.stanford.edu/>
+PREFIX sg:   <http://example.org/skillgraph#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+SELECT ?skill ?label
+WHERE {
+  ?skill a wp:RDypR0oXIRMztqgVRB70kK2 ;
+         rdfs:label ?label .
+  FILTER(STRSTARTS(STR(?skill), "http://example.org/skillgraph#"))
+}
+ORDER BY ?label

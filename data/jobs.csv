@@ -1,0 +1,9 @@
+postingId,company,role,location,skill
+1,SAP,Data Scientist,India,RAG
+2,SAP,Data Scientist,Germany,RAG
+2,SAP,Data Scientist,Germany,Python
+3,Acme Corp,Knowledge Engineer,India,Knowledge Graph
+3,Acme Corp,Knowledge Engineer,India,SPARQL
+4,Globex,AI Engineer,Remote,AI Agents
+4,Globex,AI Engineer,Remote,RAG
+5,Globex,Data Analyst,India,SQL

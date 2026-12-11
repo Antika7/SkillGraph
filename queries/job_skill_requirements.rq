@@ -1,0 +1,17 @@
+# Skills required by one job posting.
+# Bind: ?postingId (xsd:integer).
+# Columns: ?skill ?skillLabel
+
+PREFIX wp:   <http://webprotege.stanford.edu/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?skill ?skillLabel
+WHERE {
+  ?job a wp:R7gOaNLr1oaCPKINYsyjUE3 ;
+       wp:RD120B3fNevHZJxXaCySJP4 ?postingId ;
+       wp:ReG3hMOPxxWJI999V4chCt  ?req .
+  ?req wp:R8iGC4wfQqZsUx25RbbBSzB ?skill .
+  ?skill rdfs:label ?skillLabel .
+  FILTER(STRSTARTS(STR(?job), "http://example.org/skillgraph#"))
+}
+ORDER BY ?skillLabel
